@@ -9,11 +9,11 @@
         <Configurations>Debug;Release</Configurations>
         <Platforms>AnyCPU</Platforms>
         <Version>1.0.2.0</Version>
-        <LangVersion>11</LangVersion>
+        <LangVersion>10</LangVersion>
     </PropertyGroup>
     
     <ItemGroup>
-      <PackageReference Include="YamlDotNet" Version="16.2.0" />
+      <PackageReference Include="YamlDotNet" Version="18.0.0" />
     </ItemGroup>
 
     <PropertyGroup Condition="'$(Configuration)' == 'Release'">

@@ -34,6 +34,16 @@ public class CommentGatheringTypeInspector : TypeInspectorSkeleton
             .Select(d => new CommentsPropertyDescriptor(d));
     }
 
+    public override bool HasParseMethod(Type type)
+    {
+        return _innerTypeDescriptor.HasParseMethod(type);
+    }
+
+    public override object Parse(string value, Type expectedType)
+    {
+        return _innerTypeDescriptor.Parse(value, expectedType);
+    }
+
     private sealed class CommentsPropertyDescriptor : IPropertyDescriptor
     {
         private readonly IPropertyDescriptor _baseDescriptor;
